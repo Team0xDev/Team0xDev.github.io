@@ -16,9 +16,9 @@
     });
     // Función para cambiar el color del título    
         function cambiarColor(elemento){
-            elemento.style.color = "white"; // Cambiar el color del texto a rojo
+            elemento.style.color = "aliceblue" // Cambiar el color del texto a rojo
         }
     // Función para restaurar el color original del título  
         function restaurarColor(elemento){
-            elemento.style.color = "black"; // Cambiar el color del texto a azul
+            elemento.style.color = ""; // Cambiar el color del texto a azul
         }
